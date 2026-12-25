@@ -14,7 +14,7 @@ const Footer = () => {
             Instagram
           </a>
           , or{' '}
-          <a href="mailto:mahakpateluux@gmail.com">Email</a> me at mahakpateluux@gmail.com.
+          <a href="mailto:mahakpateluiux@gmail.com">Email</a> me at mahakpateluiux@gmail.com.
         </p>
       </div>
       <p className="copyright">© 2024 Mahak Patel. All rights reserved.</p>

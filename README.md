@@ -49,8 +49,8 @@
 ## 🚀 Running This Locally
 
 ```bash
-git clone https://github.com/oyemahak/devfolio-react.git
-cd devfolio-react
+git clone https://github.com/Oyemahak/MahakPatel.git
+cd MahakPatel
 npm install
 npm run dev
 ```

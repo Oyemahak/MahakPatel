@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/play", "destination": "/index.html" },
+    { "source": "/about", "destination": "/index.html" },
+    { "source": "/touchme", "destination": "/index.html" },
+    { "source": "/memorygame", "destination": "/index.html" }
+  ]
+}

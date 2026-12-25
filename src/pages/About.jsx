@@ -41,7 +41,7 @@ const About = () => {
               <a href="https://github.com/Oyemahak" aria-label="GitHub"><i className="fab fa-github"></i></a>
               <a href="https://www.instagram.com/oyemahak/" aria-label="Instagram"><i className="fab fa-instagram"></i></a>
               <a href="https://www.linkedin.com/in/mahak-patel-167640150/" aria-label="LinkedIn"><i className="fab fa-linkedin"></i></a>
-              <a href="mailto:mahakpateluux@gmail.com" aria-label="Email"><i className="fas fa-envelope"></i></a>
+              <a href="mailto:mahakpateluiux@gmail.com" aria-label="Email"><i className="fas fa-envelope"></i></a>
             </div>
           </div>
         </div>

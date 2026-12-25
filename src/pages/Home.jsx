@@ -56,7 +56,7 @@ function Home() {
                 >
                   <i className="fab fa-linkedin"></i>
                 </a>
-                <a href="mailto:mahakpateluux@gmail.com" aria-label="Email">
+                <a href="mailto:mahakpateluiux@gmail.com" aria-label="Email">
                   <i className="fas fa-envelope"></i>
                 </a>
               </div>

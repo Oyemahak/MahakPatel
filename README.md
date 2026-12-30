@@ -12,7 +12,7 @@
 - **4 Interactive Themes** – Moon 🌙, Snow ❄️, Rain 🌧️, Default 🕶️  
 - **Mini-Games** – Memory and Reaction games? Yep.  
 - **Switchable Project Tabs** – UX 🧠 and Dev 💻 in one view  
-- **FormSubmit Integration** – Form works without backend  
+- **Real Backend** – Contact form and skills list use a separate Express and MongoDB API (admin-dashboard-mahak)  
 - **Animations + Weather FX** – Not just theme switch, a whole vibe  
 - **Theme-Specific Resume Hover Effects** – Yes, even lightning ⚡
 
@@ -24,7 +24,7 @@
 ```
 - ⚛️ React (via Vite) – Modern setup, fast refresh
 - 🎨 CSS + theme-animations.css – Custom-built weather FX
-- 📧 FormSubmit – Email form submission without server
+- 📧 Express + MongoDB API – Separate project behind the contact form and skills list
 - 🎮 JS + DOM – Mini-games and UI interactions
 - 🚀 Font Awesome – For icons that do the talking
 ```

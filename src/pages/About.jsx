@@ -49,7 +49,7 @@ const About = () => {
         <div className="intro-right">
           <img src="/assets/images/about-image.svg" alt="Professional web developer and UI/UX designer illustration" />
           <p className="cta">
-            Aside from design, I enjoy trekking, camping, and I'm a professional badminton player.
+            Aside from design, I enjoy trekking, camping and badminton.
           </p>
         </div>
       </section>

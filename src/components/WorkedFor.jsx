@@ -9,8 +9,9 @@ const WorkedFor = () => {
           <div className="company-14 tooltip">
             <img src="/assets/images/company1.png" alt="Citi (Accenture client)" />
             <span className="tooltiptext">
-              Led UX design for internal B2B dashboards. Focused on usability
-              improvements, interaction design, and system flows as a core contributor
+              UX design on Citi client programs at Accenture: reusable UI components and
+              states for data-heavy screens, and user flows and heuristic evaluations in
+              support of senior designers.
             </span>
           </div>
           <div className="company-23 tooltip">
@@ -30,9 +31,8 @@ const WorkedFor = () => {
           <div className="company-14 tooltip">
             <img src="/assets/images/company4.png" alt="CanSTEM Education" />
             <span className="tooltiptext">
-              Redesigned web platforms and managed digital service delivery. Conducted UX
-              research, improved SEO, and enhanced user engagement for the school's
-              families
+              Redesigned the school's website and maintain its pages, enrollment forms, SEO
+              and hosting.
             </span>
           </div>
         </div>
